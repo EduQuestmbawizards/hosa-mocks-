@@ -1,0 +1,605 @@
+{
+  "test_slug": "hcie-practice-pack-2026",
+  "test_meta": {
+    "title": "HCIE – 2026–2027 Multi-Pattern News Recall & Tiebreaker Simulation",
+    "event": "HCIE",
+    "kind": "mock",
+    "total_questions": 31,
+    "duration_min": 60,
+    "sort_order": 20,
+    "instant_feedback": false,
+    "is_free": false,
+    "shuffle_questions": false,
+    "instructions": "Full 60-minute HOSA Healthcare Issues Exam covering July 1 – November 15, 2026 health news from MNT, JHU, ScienceDaily & Healthline, plus official Tiebreaker Essay simulation."
+  },
+  "questions": [
+    {
+      "sort_order": 1,
+      "section": "Healthline • Nov 2026",
+      "type": "mcq_single",
+      "stem": "According to a November 2026 Healthline report on the U.S. measles resurgence, how many total U.S. measles cases were recorded in 2026—a 35-year high—prompting PAHO to revoke U.S. measles elimination status?",
+      "options": [
+        "1,280 cases",
+        "2,945 cases",
+        "5,412 cases",
+        "8,150 cases"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "5,412 U.S. measles cases — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Healthline • Nov 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 2,
+      "section": "Healthline • Nov 2026",
+      "type": "mcq_single",
+      "stem": "In the same November 2026 Healthline report on U.S. measles outbreaks, approximately what percentage of cases occurred among individuals who were unvaccinated or had an unknown vaccination status?",
+      "options": [
+        "68%",
+        "79%",
+        "85%",
+        "96%"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "96% unvaccinated/unknown — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Healthline • Nov 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 3,
+      "section": "Healthline • Nov 2026",
+      "type": "mcq_single",
+      "stem": "According to a November 2026 Healthline report, the FDA ordered safety labeling updates for GLP-1 receptor agonist medications (such as semaglutide) due to a rare but serious risk of which ocular condition?",
+      "options": [
+        "Acute angle-closure glaucoma",
+        "Non-arteritic anterior ischemic optic neuropathy (NAION)",
+        "Central retinal vein occlusion",
+        "Posterior subcapsular cataracts"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "NAION optic neuropathy — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Healthline • Nov 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 4,
+      "section": "Healthline • Sep 2026",
+      "type": "mcq_single",
+      "stem": "In September 2026, Healthline reported that the FDA approved four updated COVID-19 vaccines for the 2026–2027 season. Which specific JN.1-lineage variant do all four updated vaccines target?",
+      "options": [
+        "KP.3.1.1",
+        "XFG (also known as Stratus)",
+        "BA.2.86",
+        "XBB.1.5"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "JN.1-lineage XFG / Stratus — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Healthline • Sep 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 5,
+      "section": "Healthline • Sep 2026",
+      "type": "mcq_single",
+      "stem": "Which of the four FDA-approved 2026–2027 COVID-19 vaccines covered by Healthline in September 2026 utilizes a protein-based platform rather than mRNA technology?",
+      "options": [
+        "Comirnaty",
+        "Spikevax",
+        "Mnexspike",
+        "Nuvaxovid"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Nuvaxovid protein vaccine — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Healthline • Sep 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 6,
+      "section": "Healthline • Nov 2026",
+      "type": "mcq_single",
+      "stem": "According to a November 2026 Healthline report on cardiovascular risk in young adults, regular consumption of energy drinks and stimulant supplements was linked to what change in heart attack risk among adults under age 35?",
+      "options": [
+        "Doubling the risk",
+        "Tripling the risk",
+        "Quadrupling the risk",
+        "No statistically significant change"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Quadrupled heart attack risk — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Healthline • Nov 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 7,
+      "section": "Healthline • Nov 2026",
+      "type": "mcq_single",
+      "stem": "In a November 2026 Healthline report on early-onset type 2 diabetes, what percentage of young adults achieved clinical diabetes remission through a supervised low-calorie diet and structured exercise program?",
+      "options": [
+        "24%",
+        "38%",
+        "54%",
+        "71%"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "54% type 2 diabetes remission — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Healthline • Nov 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 8,
+      "section": "Johns Hopkins • Oct 2026",
+      "type": "mcq_single",
+      "stem": "According to an October 2026 study from the Johns Hopkins Bloomberg School of Public Health, older adults who napped frequently (most days or every day) had what percentage higher risk of developing dementia compared with those who rarely or never napped?",
+      "options": [
+        "15%",
+        "28%",
+        "48%",
+        "72%"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "48% higher dementia risk — JHU",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Johns Hopkins • Oct 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 9,
+      "section": "Johns Hopkins • Sep 2026",
+      "type": "mcq_single",
+      "stem": "In September 2026, the Johns Hopkins Center for Health Security and coalition partners urged Congress to fully reauthorize which federal biosecurity and public health preparedness statute?",
+      "options": [
+        "Affordable Care Act (ACA)",
+        "Pandemic and All-Hazards Preparedness Act (PAHPA)",
+        "HITECH Act",
+        "Emergency Medical Treatment and Labor Act (EMTALA)"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Reauthorize PAHPA — JHU",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Johns Hopkins • Sep 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 10,
+      "section": "Johns Hopkins • Jul 2026",
+      "type": "mcq_single",
+      "stem": "According to a July 2026 Johns Hopkins Bloomberg School of Public Health release on the Lancet HIV Commission report, how many older adults globally are projected to be living with HIV by 2040?",
+      "options": [
+        "5.4 million",
+        "11.8 million",
+        "20.2 million",
+        "34.0 million"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "20.2 million older adults — JHU",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Johns Hopkins • Jul 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 11,
+      "section": "Medical News Today • Nov 2026",
+      "type": "mcq_single",
+      "stem": "According to a November 14, 2026 Medical News Today report on the 'Beyond BMI' diagnostic framework, what two categories are used once excess adiposity is confirmed via waist circumference or waist-to-height ratio?",
+      "options": [
+        "Type I obesity and Type II obesity",
+        "Clinical obesity and preclinical obesity",
+        "Metabolic obesity and structural obesity",
+        "Acute obesity and chronic obesity"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Clinical vs. preclinical obesity — MNT",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Medical News Today • Nov 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 12,
+      "section": "Medical News Today • Oct 2026",
+      "type": "mcq_single",
+      "stem": "According to an October 30, 2026 Medical News Today report, top medical societies introduced a 'Female Life Stage framework' for cardiovascular health identifying which life event as a critical window for unmasking future heart risk?",
+      "options": [
+        "Adolescence",
+        "Pregnancy and the postpartum stage",
+        "Early childhood",
+        "Age 80 and older"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Pregnancy & postpartum window — MNT",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Medical News Today • Oct 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 13,
+      "section": "Medical News Today • Oct 2026",
+      "type": "mcq_single",
+      "stem": "According to an October 2026 Medical News Today report on phase 2 clinical trials, which investigational weight-loss medication achieved up to 9.8% mean weight loss with potentially fewer gastrointestinal side effects than GLP-1 drugs?",
+      "options": [
+        "Tirzepatide",
+        "Petrelintide",
+        "Orforglipron",
+        "Survodutide"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Petrelintide 9.8% weight loss — MNT",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Medical News Today • Oct 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 14,
+      "section": "ScienceDaily • Sep 2026",
+      "type": "mcq_single",
+      "stem": "According to a September 2026 ScienceDaily report on human brain aging between ages 50 and 75, researchers observed a sharp decline in which resident brain immune cells alongside deterioration of the genome's 3D architecture?",
+      "options": [
+        "Astrocytes",
+        "Oligodendrocytes",
+        "Microglia",
+        "Schwann cells"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Microglia decline ages 50–75 — SD",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "ScienceDaily • Sep 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 15,
+      "section": "ScienceDaily • Aug 2026",
+      "type": "mcq_single",
+      "stem": "According to an August 2026 ScienceDaily review of over 350 studies, lowering dietary protein intake elevates which longevity-associated hormone that improves glucose regulation and lowers systemic inflammation?",
+      "options": [
+        "Ghrelin",
+        "Fibroblast growth factor 21 (FGF21)",
+        "Aldosterone",
+        "Erythropoietin"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "FGF21 longevity hormone — SD",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "ScienceDaily • Aug 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 16,
+      "section": "ScienceDaily • Nov 2026",
+      "type": "mcq_single",
+      "stem": "According to a November 1, 2026 ScienceDaily report on tea drinking and cardiovascular outcomes, what habit reversed the protective heart benefits of regular tea consumption?",
+      "options": [
+        "Adding dairy milk to black tea",
+        "Drinking tea at burning-hot temperatures",
+        "Steeping tea leaves for more than 3 minutes",
+        "Consuming decaffeinated green tea"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Burning-hot tea reverses benefits — SD",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "ScienceDaily • Nov 2026",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 17,
+      "section": "Study Interpretation",
+      "type": "mcq_single",
+      "stem": "In the October 2026 Johns Hopkins Bloomberg School of Public Health study linking daily daytime napping with a 48% higher risk of dementia, what key methodological caution did senior author Adam Spira emphasize?",
+      "options": [
+        "Afternoon naps directly cause neuronal apoptosis in the hippocampus",
+        "Because the study is observational, frequent or unintended napping is likely an early symptom of underlying brain changes rather than a direct cause of dementia",
+        "Eliminating daytime naps completely prevents Alzheimer's disease",
+        "Brief 15-minute naps carry greater neurological risk than 2-hour naps"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Observational; early brain sign — JHU",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Study Interpretation",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 18,
+      "section": "Health Policy",
+      "type": "mcq_single",
+      "stem": "Why did four major U.S. medical societies issue independent 2026–2027 respiratory virus vaccination guidelines in September 2026, as covered by Healthline?",
+      "options": [
+        "All mRNA vaccines had been permanently withdrawn from the U.S. market",
+        "The CDC had not yet issued updated COVID-19 or RSV recommendations for the 2026–2027 season",
+        "Seasonal influenza vaccines were discontinued for adults under age 65",
+        "Monoclonal RSV antibodies were restricted for newborns"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "CDC hadn't issued 26–27 guidance — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Health Policy",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 19,
+      "section": "Clinical Guidelines",
+      "type": "mcq_single",
+      "stem": "Under the November 2026 'Beyond BMI' diagnostic framework reported by Medical News Today, how does a clinician distinguish 'clinical obesity' from 'preclinical obesity'?",
+      "options": [
+        "Clinical obesity requires a BMI strictly greater than 40 kg/m²",
+        "Clinical obesity is defined by excess body fat that is already causing active organ dysfunction or impairing routine daily activities",
+        "Preclinical obesity applies only to patients under age 18",
+        "Clinical obesity requires a confirmed diagnosis of type 1 diabetes"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Active organ/activity impairment — MNT",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Clinical Guidelines",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 20,
+      "section": "Public Health Evidence",
+      "type": "mcq_single",
+      "stem": "According to the November 1, 2026 ScienceDaily report from Columbia University's Mailman School of Public Health, how do recent findings revise older public perceptions of low-to-moderate alcohol intake?",
+      "options": [
+        "One alcoholic drink daily reduces all-cause mortality by 30%",
+        "There is no overall health-protective benefit at low drinking levels, and moderate intake is associated with elevated cancer and mortality risks",
+        "Distilled spirits are cardioprotective while red wine increases stroke risk",
+        "Alcohol metabolism has no clinical impact prior to age 70"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "No low-dose benefit; higher risk — SD",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Public Health Evidence",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 21,
+      "section": "Source-to-Discovery Matching",
+      "type": "mcq_single",
+      "stem": "[Source-to-Discovery Matching] Match the 2026 health research finding: \"Routine blood test biomarker linked to higher dementia risk in a cohort of >300,000 adults\"",
+      "options": [
+        "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
+        "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
+        "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
+        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
+        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Abnormal hemoglobin & dementia — MNT",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Source-to-Discovery Matching",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 22,
+      "section": "Source-to-Discovery Matching",
+      "type": "mcq_single",
+      "stem": "[Source-to-Discovery Matching] Match the 2026 health research finding: \"Essential amino acids whose restriction slows cellular aging pathways in a 350-study review\"",
+      "options": [
+        "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
+        "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
+        "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
+        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
+        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Methionine, isoleucine, valine — SD",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Source-to-Discovery Matching",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 23,
+      "section": "Source-to-Discovery Matching",
+      "type": "mcq_single",
+      "stem": "[Source-to-Discovery Matching] Match the 2026 health research finding: \"Outbreak declared over by the FDA on September 11, 2026, treated with a 7–10 day antibiotic course\"",
+      "options": [
+        "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
+        "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
+        "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
+        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
+        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Cyclospora 7–10 day antibiotics — MNT",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Source-to-Discovery Matching",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 24,
+      "section": "Source-to-Discovery Matching",
+      "type": "mcq_single",
+      "stem": "[Source-to-Discovery Matching] Match the 2026 health research finding: \"Asymmetric structural remodeling of cardiac autonomic nerves induced by regular aerobic exercise\"",
+      "options": [
+        "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
+        "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
+        "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
+        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
+        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+      ],
+      "correct": [
+        5
+      ],
+      "explanation": "Left/right cardiac nerve remodeling — SD",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Source-to-Discovery Matching",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 25,
+      "section": "Source-to-Discovery Matching",
+      "type": "mcq_single",
+      "stem": "[Source-to-Discovery Matching] Match the 2026 health research finding: \"FDA safety labeling update linking GLP-1 receptor agonists to sudden vision loss\"",
+      "options": [
+        "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
+        "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
+        "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
+        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
+        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+      ],
+      "correct": [
+        4
+      ],
+      "explanation": "GLP-1 label update for NAION — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Source-to-Discovery Matching",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 26,
+      "section": "Source-to-Discovery Matching",
+      "type": "mcq_single",
+      "stem": "[Source-to-Discovery Matching] Match the 2026 health research finding: \"Loss of 26-year U.S. elimination status after 5,412 confirmed cases in 2026\"",
+      "options": [
+        "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
+        "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
+        "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
+        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
+        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "U.S. measles elimination loss — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Source-to-Discovery Matching",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 27,
+      "section": "Fact-Check Verification",
+      "type": "mcq_single",
+      "stem": "According to September 2026 Healthline coverage, all four FDA-approved 2026–2027 COVID-19 vaccines target the JN.1-lineage XFG (Stratus) variant.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "All 4 target XFG/Stratus — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Fact-Check Verification",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 28,
+      "section": "Fact-Check Verification",
+      "type": "mcq_single",
+      "stem": "According to the July 2026 Lancet HIV Commission report covered by Johns Hopkins, the global population of older adults living with HIV is projected to decline below 2 million by 2040.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Projected to rise to 20.2M — JHU",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Fact-Check Verification",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 29,
+      "section": "Fact-Check Verification",
+      "type": "mcq_single",
+      "stem": "Under the November 2026 'Beyond BMI' framework covered by Medical News Today, BMI alone is sufficient to diagnose clinical obesity without assessing organ function or waist measurements.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Requires waist & organ check — MNT",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Fact-Check Verification",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 30,
+      "section": "Fact-Check Verification",
+      "type": "mcq_single",
+      "stem": "According to a November 2026 Healthline report, 54% of young adults with early-onset type 2 diabetes achieved remission through a supervised low-calorie diet and structured exercise program.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "54% remission rate — HL",
+      "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
+      "topic": "Fact-Check Verification",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 31,
+      "section": "Tiebreaker Essay",
+      "type": "essay",
+      "stem": "Tiebreaker Prompt A (Infectious Disease & Public Health Policy): In November 2026, the United States faced the revocation of its 26-year measles elimination status after recording 5,412 cases. Identify two epidemiological drivers of this resurgence and propose two evidence-based interventions public health agencies can deploy to restore herd immunity.\n\nWrite your official ~500-word analysis in the essay box below.",
+      "options": [],
+      "correct": [
+        0
+      ],
+      "explanation": "Model Scoring Points: (1) Drivers: Falling childhood MMR vaccination rates fueled by vaccine hesitancy and misinformation (96% of 2026 cases occurred in unvaccinated or unknown-status individuals), combined with measles' extreme airborne transmissibility ($R_0 = 12–18$) and international travel importations. (2) Interventions: Deploying trusted local primary care clinicians and community health workers for culturally tailored vaccine counseling, alongside mobile immunization clinics and school-based catch-up drives in under-vaccinated counties to protect infants under 12 months.",
+      "source_ref": "HOSA Official Tiebreaker Essay Standard",
+      "topic": "Tiebreaker Essay",
+      "difficulty": "hard"
+    }
+  ]
+}

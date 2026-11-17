@@ -1,0 +1,714 @@
+{
+  "test_slug": "st-practice-pack-2026",
+  "test_meta": {
+    "title": "ST – Multi-Pattern Comprehensive Practice Pack (2026–2027)",
+    "event": "ST",
+    "kind": "practice",
+    "total_questions": 35,
+    "duration_min": 45,
+    "sort_order": 15,
+    "instant_feedback": true,
+    "is_free": false,
+    "shuffle_questions": false,
+    "instructions": "Official 2026–2027 HOSA Multi-Pattern Preparation Pack covering Standard MCQs, Clinical Case Vignettes, Instrument Matching, and Procedural Drills with instant feedback."
+  },
+  "questions": [
+    {
+      "sort_order": 1,
+      "section": "Profession of CST",
+      "type": "mcq_single",
+      "stem": "Which organization is responsible for administering the national certification exam for Certified Surgical Technologists (CSTs)?",
+      "options": [
+        "Association of Surgical Technologists (AST)",
+        "National Board of Surgical Technology and Surgical Assisting (NBSTSA)",
+        "Accreditation Review Council on Education in Surgical Technology and Surgical Assisting (ARC/STSA)",
+        "Association of periOperative Registered Nurses (AORN)"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "NBSTSA administers CST exam",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Profession of CST",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 2,
+      "section": "Legal & Ethics",
+      "type": "mcq_single",
+      "stem": "Under the legal doctrine of respondeat superior in the operating room, who bears liability for the negligent acts of a hospital-employed surgical technologist?",
+      "options": [
+        "Only the circulating registered nurse",
+        "Only the surgical technologist personally",
+        "Both the hospital employer and the surgical technologist",
+        "The anesthesiologist supervising the room"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Hospital & CST share liability",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Legal & Ethics",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 3,
+      "section": "OR Environment",
+      "type": "mcq_single",
+      "stem": "What is the recommended relative humidity range inside an operating room to inhibit microbial growth and reduce static electricity?",
+      "options": [
+        "10% to 20%",
+        "20% to 60%",
+        "65% to 80%",
+        "80% to 95%"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "20%–60% OR relative humidity",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "OR Environment",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 4,
+      "section": "OR Safety",
+      "type": "mcq_single",
+      "stem": "Which class of fire extinguisher is specifically recommended for energized electrical equipment fires in the operating room?",
+      "options": [
+        "Class A (pressurized water)",
+        "Class B (flammable liquid foam)",
+        "Class C (carbon dioxide or halon)",
+        "Class D (combustible metal dry powder)"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Class C = electrical equipment fires",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "OR Safety",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 5,
+      "section": "Asepsis",
+      "type": "mcq_single",
+      "stem": "When opening a sterile peel pack onto the sterile back table, what width around the outer perimeter of the wrapper is considered unsterile?",
+      "options": [
+        "0.5 inch",
+        "1 inch",
+        "2 inches",
+        "3 inches"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "1-inch unsterile perimeter",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Asepsis",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 6,
+      "section": "Sterilization",
+      "type": "mcq_single",
+      "stem": "What is the minimum exposure time for a standard pre-vacuum (dynamic air removal) steam autoclave cycle operating at 270°F (132°C)?",
+      "options": [
+        "4 minutes",
+        "10 minutes",
+        "15 minutes",
+        "30 minutes"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "4 minutes at 270°F pre-vacuum",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Sterilization",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 7,
+      "section": "Sterilization",
+      "type": "mcq_single",
+      "stem": "Which biological indicator spore is used to verify the efficacy of ethylene oxide (EtO) gas sterilization?",
+      "options": [
+        "Geobacillus stearothermophilus",
+        "Bacillus atrophaeus",
+        "Staphylococcus epidermidis",
+        "Clostridioides difficile"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Bacillus atrophaeus tests EtO",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Sterilization",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 8,
+      "section": "Instrumentation",
+      "type": "mcq_single",
+      "stem": "Which surgical retractor is a deep, handheld, right-angled instrument featuring a broad heart-shaped blade used to retract the liver or lungs?",
+      "options": [
+        "Richardson retractor",
+        "Harrington (Sweetheart) retractor",
+        "Army-Navy retractor",
+        "Weitlaner self-retaining retractor"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Harrington / Sweetheart retractor",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 9,
+      "section": "Instrumentation",
+      "type": "mcq_single",
+      "stem": "Which scalpel blade is most commonly loaded onto a #3 knife handle for making a standard skin incision?",
+      "options": [
+        "#10 blade",
+        "#20 blade",
+        "#21 blade",
+        "#22 blade"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "#10 blade fits #3 handle",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 10,
+      "section": "Supplies & Sutures",
+      "type": "mcq_single",
+      "stem": "Which type of suture needle point is best suited for suturing friable parenchymal organs such as the liver, spleen, or kidney?",
+      "options": [
+        "Reverse cutting needle",
+        "Conventional cutting needle",
+        "Blunt-point needle",
+        "Spatula micropoint needle"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Blunt-point needle for liver/kidney",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Supplies & Sutures",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 11,
+      "section": "Supplies & Sutures",
+      "type": "mcq_single",
+      "stem": "Compared to plain surgical gut, what advantage does polydioxanone (PDS II) monofilament suture provide?",
+      "options": [
+        "Faster absorption within 5 days",
+        "Extended wound support up to 6 weeks with minimal tissue reactivity",
+        "High capillarity due to braided multifilament fibers",
+        "Permanent non-absorbable tensile strength"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "PDS II = ~6 weeks wound support",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Supplies & Sutures",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 12,
+      "section": "Wound Healing",
+      "type": "mcq_single",
+      "stem": "Which phase of surgical wound healing is characterized by fibroblast proliferation, collagen synthesis, and angiogenesis?",
+      "options": [
+        "Inflammatory (lag) phase",
+        "Proliferative phase",
+        "Maturation (remodeling) phase",
+        "Hemostatic phase"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Proliferative = collagen & angiogenesis",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Wound Healing",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 13,
+      "section": "Hemostasis",
+      "type": "mcq_single",
+      "stem": "Which topical hemostatic agent is derived from purified bovine corium collagen and accelerates platelet aggregation upon contact with blood?",
+      "options": [
+        "Surgicel (oxidized regenerated cellulose)",
+        "Avitene (microfibrillar collagen hemostat)",
+        "Bone wax",
+        "Gelfoam gelatin sponge"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Avitene = bovine microfibrillar collagen",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Hemostasis",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 14,
+      "section": "Surgical Anatomy",
+      "type": "mcq_single",
+      "stem": "What is the anatomical name of the fibrous and serous capsule that tightly covers the external surface of the liver? (Official HOSA Sample Question)",
+      "options": [
+        "Bowman's capsule",
+        "Glisson's capsule",
+        "Tenon's capsule",
+        "Gerota's fascia"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Glisson's capsule covers liver",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Surgical Anatomy",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 15,
+      "section": "Surgical Anatomy",
+      "type": "mcq_single",
+      "stem": "Which anatomical layer forms the primary posterior wall of the inguinal canal?",
+      "options": [
+        "External oblique aponeurosis",
+        "Transversalis fascia",
+        "Inguinal (Poupart's) ligament",
+        "Rectus abdominis muscle"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Transversalis fascia = posterior wall",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Surgical Anatomy",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 16,
+      "section": "Case Vignette",
+      "type": "mcq_single",
+      "stem": "Case 1 — Laparoscopic Cholecystectomy: During dissection of the hepatocystic triangle to achieve the 'Critical View of Safety,' the surgeon asks the CST to point out the anatomical borders of Calot's triangle before clipping the cystic duct. Which three structures form these borders?",
+      "options": [
+        "Cystic duct, common hepatic duct, and inferior border of the liver",
+        "Common bile duct, hepatic portal vein, and proper hepatic artery",
+        "Cystic artery, gallbladder fundus, and first part of the duodenum",
+        "Right hepatic duct, left hepatic duct, and head of the pancreas"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Cystic duct, common hepatic duct, liver",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Case Vignette",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 17,
+      "section": "Case Vignette",
+      "type": "mcq_single",
+      "stem": "Case 2 — Parotidectomy: A 52-year-old patient undergoes a superficial parotidectomy for a benign pleomorphic adenoma. Which cranial nerve courses directly through the parotid gland and must be monitored and preserved to prevent ipsilateral facial paralysis?",
+      "options": [
+        "Trigeminal nerve (CN V)",
+        "Facial nerve (CN VII)",
+        "Glossopharyngeal nerve (CN IX)",
+        "Vagus nerve (CN X)"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Facial nerve / CN VII in parotid",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Case Vignette",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 18,
+      "section": "Case Vignette",
+      "type": "mcq_single",
+      "stem": "Case 3 — Anesthesia Crisis: Ten minutes after induction with sevoflurane and succinylcholine, a pediatric patient develops masseter muscle rigidity, tachycardia, unexplained hypercapnia ($ETCO_2 > 60$ mmHg), and a rapidly rising core temperature. What is the underlying cellular mechanism, and what drug must be administered immediately?",
+      "options": [
+        "Excessive potassium efflux; administer intravenous calcium gluconate",
+        "Uncontrolled calcium release from the skeletal muscle sarcoplasmic reticulum; administer dantrolene sodium",
+        "Acute histamine release; administer intravenous epinephrine",
+        "Severe hyponatremia; administer hypertonic saline"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "SR Ca2+ release; dantrolene sodium",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Case Vignette",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 19,
+      "section": "Case Vignette",
+      "type": "mcq_single",
+      "stem": "Case 4 — Electrosurgery Safety: Before an open laparotomy using monopolar electrocautery (Bovie), the circulating nurse and CST verify placement of the dispersive electrode (grounding pad). Which placement site is safest to prevent thermal burns?",
+      "options": [
+        "Directly over the iliac crest bony prominence",
+        "Over a clean, dry, well-vascularized muscle mass (such as the anterior thigh) close to the operative site",
+        "Directly over a healed midline abdominal scar",
+        "Immediately overlying a titanium hip prosthesis"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Clean, well-vascularized muscle mass",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Case Vignette",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 20,
+      "section": "Case Vignette",
+      "type": "mcq_single",
+      "stem": "Case 5 — Vascular Anastomosis: During a femoropopliteal bypass, the vascular surgeon requests a partial-occlusion, non-crushing vascular clamp with fine atraumatic longitudinal serrations. Which instrument should the CST pass?",
+      "options": [
+        "Carmalt clamp",
+        "Satinsky clamp",
+        "Heaney hysterectomy clamp",
+        "Kocher (Ochsner) forceps"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Satinsky = partial-occlusion vascular",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Case Vignette",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 21,
+      "section": "Case Vignette",
+      "type": "mcq_single",
+      "stem": "Case 6 — Wound Classification: A patient arrives in the OR for an emergency exploratory laparotomy due to a perforated sigmoid diverticulum with purulent fecal peritonitis. How is this surgical wound classified?",
+      "options": [
+        "Class I (Clean)",
+        "Class II (Clean-Contaminated)",
+        "Class III (Contaminated)",
+        "Class IV (Dirty/Infected)"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Class IV = Dirty/Infected perforation",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Case Vignette",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 22,
+      "section": "Case Vignette",
+      "type": "mcq_single",
+      "stem": "Case 7 — Instrument Passing & Ergonomics: A right-handed surgeon holds out a hand for a loaded needle holder to place deep fascial sutures. How must the CST orient the needle when slapping the instrument into the surgeon's palm?",
+      "options": [
+        "Pointing downward toward the floor",
+        "Pointing upward and toward the surgeon's thumb (to the left) in the ready-to-use position",
+        "Pointing backward toward the CST's chest",
+        "Clamped at the swaged end of the needle"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Upward/toward surgeon's thumb",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Case Vignette",
+      "difficulty": "hard"
+    },
+    {
+      "sort_order": 23,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"Allis tissue forceps\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        6
+      ],
+      "explanation": "Allis = interlocking teeth for tough tissue",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 24,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"Babcock tissue forceps\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Babcock = atraumatic fenestrated tip",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 25,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"Mixter forceps\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        7
+      ],
+      "explanation": "Mixter = right-angle clamp",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 26,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"STERRAD system\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "STERRAD = H2O2 gas plasma",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 27,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"Yankauer suction tip\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Yankauer = rigid tonsillar suction",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 28,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"Poole suction tip\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        4
+      ],
+      "explanation": "Poole = abdominal cavity suction",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 29,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"Mayo scissors (curved)\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Mayo = heavy fascia/muscle scissors",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 30,
+      "section": "Instrumentation, Equipment & Supplies",
+      "type": "mcq_single",
+      "stem": "[Instrument & Sterilization Matching Drill] Match the exact clinical function or specification for: \"Metzenbaum scissors\"",
+      "options": [
+        "Atraumatic, non-perforating fenestrated tip used for delicate tubular structures (appendix, fallopian tube)",
+        "Rigid, angled tip used primarily for oropharyngeal and tonsillar suctioning",
+        "Heavy-bladed scissors designed for cutting tough tissue such as fascia, muscle, and tendon",
+        "Low-temperature hydrogen peroxide gas plasma sterilizer for heat- and moisture-sensitive endoscopes",
+        "Multi-perforated outer sleeve tip designed to aspirate large volumes of fluid from the abdominal cavity",
+        "Delicate, long-handled scissors with a high shank-to-blade ratio used for dissecting fine tissue",
+        "Grasping forceps with interlocking teeth at the tip used on tough tissue to be excised (e.g., breast, fascia)",
+        "Right-angle (75°–90°) clamp used for dissecting around vessels and passing ligatures or vessel loops"
+      ],
+      "correct": [
+        5
+      ],
+      "explanation": "Metzenbaum = delicate tissue scissors",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "Instrumentation, Equipment & Supplies",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 31,
+      "section": "OR Environment & Safety Standards",
+      "type": "mcq_single",
+      "stem": "During the surgical hand scrub, antisepsis begins at the cleanest area—the ________________________—and proceeds systematically down to 2 inches above the elbows.",
+      "options": [
+        "Fingernails and subungual spaces under running water",
+        "Palms and dorsal surfaces of both hands",
+        "Forearms systematically up to 2 inches above the elbows",
+        "Wrists and interdigital webs"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Official standard: Fingernails / subungual areas",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "OR Environment & Safety Standards",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 32,
+      "section": "OR Environment & Safety Standards",
+      "type": "mcq_single",
+      "stem": "Positive air pressure in the operating room requires a minimum of ________ total air exchanges per hour, with at least 4 exchanges consisting of outside air.",
+      "options": [
+        "20 total air exchanges per hour (with at least 4 outside air)",
+        "12 total air exchanges per hour (with 2 outside air)",
+        "15 total air exchanges per hour (with 3 outside air)",
+        "25 total air exchanges per hour (with 6 outside air)"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Official standard: 20 (minimum 20 air exchanges/hour)",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "OR Environment & Safety Standards",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 33,
+      "section": "OR Environment & Safety Standards",
+      "type": "mcq_single",
+      "stem": "Surgical counts (sponges, sharps, and instruments) are performed audibly by the CST and circulating nurse at three mandatory times: prior to the start of the procedure, at the beginning of ________________________ closure, and at skin closure.",
+      "options": [
+        "Body cavity or deep wound layer closure",
+        "Subcutaneous tissue approximation closure",
+        "Subcuticular skin stitch placement",
+        "Surgical dressing and drape removal"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Official standard: Body cavity / wound (deep layer)",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "OR Environment & Safety Standards",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 34,
+      "section": "OR Environment & Safety Standards",
+      "type": "mcq_single",
+      "stem": "A ________________________ (time-out) is conducted immediately prior to skin incision with active participation of the entire surgical team to verify patient identity, surgical site, and procedure.",
+      "options": [
+        "Universal Protocol / Surgical Time-Out",
+        "Pre-induction surgical sign-in briefing",
+        "Sign-out debriefing prior to PACU transfer",
+        "Postoperative anesthesia handoff review"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Official standard: Universal Protocol / Surgical Time-Out",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "OR Environment & Safety Standards",
+      "difficulty": "medium"
+    },
+    {
+      "sort_order": 35,
+      "section": "OR Environment & Safety Standards",
+      "type": "mcq_single",
+      "stem": "The three standard angles of surgical posture/positioning for a laparoscopic pelvic procedure requiring gravity displacement of bowel away from the pelvis is the ________________________ position.",
+      "options": [
+        "Trendelenburg position (head-down tilt)",
+        "Reverse Trendelenburg position (head-up tilt)",
+        "Fowler semi-sitting position",
+        "Kraske (jackknife) prone position"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Official standard: Trendelenburg (head-down tilt)",
+      "source_ref": "AST Core Curriculum 6th Ed. & 2026-2027 Guidelines",
+      "topic": "OR Environment & Safety Standards",
+      "difficulty": "medium"
+    }
+  ]
+}

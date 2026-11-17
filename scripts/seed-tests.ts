@@ -76,6 +76,8 @@ async function seedTestFromJson(filePath: string) {
         duration_min: test_meta.duration_min || (test_meta.kind === "practice" ? 48 : 60),
         is_free: test_meta.is_free ?? false,
         is_published: true,
+        instructions: test_meta.instructions || "Official HOSA competitive preparation format.",
+        sort_order: test_meta.sort_order || (test_meta.event === "HCIE" ? 20 : 15),
         mode_config: modeConfig,
       },
       { onConflict: "slug" }
@@ -215,6 +217,14 @@ async function runSeed() {
 
   console.log("Seeding ST – Practice Set E: OR Safety & Ethics (30 questions)...");
   await seedTestFromJson("data/st-practice-set-e-30q.json");
+
+  // 6. Seed ST – Multi-Pattern Comprehensive Practice Pack (35 questions)
+  console.log("Seeding ST – Multi-Pattern Practice Pack (35 questions)...");
+  await seedTestFromJson("data/st-practice-pack-35q.json");
+
+  // 7. Seed HCIE – Multi-Pattern News Recall & Tiebreaker Simulation (31 questions)
+  console.log("Seeding HCIE – Multi-Pattern News Recall & Tiebreaker Simulation (31 questions)...");
+  await seedTestFromJson("data/hcie-practice-pack-30q.json");
 
   console.log("=================================================");
   console.log("🎉 SUCCESS: All v3 seed datasets processed!");

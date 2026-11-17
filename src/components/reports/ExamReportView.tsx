@@ -380,7 +380,7 @@ export default function ExamReportView({
             const isCorrect = ans.is_correct;
             const isSkipped = !ans.selected || ans.selected.length === 0;
 
-            const letters = ["A", "B", "C", "D", "E"];
+            const letters = ["A", "B", "C", "D", "E", "F", "G", "H"];
 
             return (
               <div

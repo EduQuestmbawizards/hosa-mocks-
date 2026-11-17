@@ -704,7 +704,7 @@ export default function ExamAttemptPage({
               {activeQuestion?.type !== "essay" && (
                 <div className="space-y-3 pt-2">
                   {(activeQuestion?.options || []).map((optText, optIdx) => {
-                    const letters = ["A", "B", "C", "D", "E"];
+                    const letters = ["A", "B", "C", "D", "E", "F", "G", "H"];
                     const qState = answers[activeQuestion.id];
                     const isSelected = qState?.selected?.[0] === optIdx;
                     const isChecked = qState?.checked;
