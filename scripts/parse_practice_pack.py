@@ -344,6 +344,33 @@ for q in sorted(hcie_questions, key=lambda x: x['num']):
 
 print(f'Total HCIE questions formatted: {len(formatted_hcie_questions)}')
 
+def reduce_to_4(q):
+    if len(q['options']) <= 4:
+        return q
+    correct_idx = q['correct'][0]
+    wrong_indices = [i for i in range(len(q['options'])) if i != correct_idx]
+    step = max(1, len(wrong_indices) // 3)
+    picked_wrong = [
+        wrong_indices[0],
+        wrong_indices[min(step, len(wrong_indices) - 2)],
+        wrong_indices[min(step * 2, len(wrong_indices) - 1)]
+    ]
+    unique_wrong = list(dict.fromkeys(picked_wrong))
+    for w in wrong_indices:
+        if len(unique_wrong) == 3:
+            break
+        if w not in unique_wrong:
+            unique_wrong.append(w)
+    kept_indices = sorted(unique_wrong + [correct_idx])
+    new_options = [q['options'][i] for i in kept_indices]
+    new_correct = [kept_indices.index(correct_idx)]
+    q['options'] = new_options
+    q['correct'] = new_correct
+    return q
+
+formatted_st_questions = [reduce_to_4(q) for q in formatted_st_questions]
+formatted_hcie_questions = [reduce_to_4(q) for q in formatted_hcie_questions]
+
 # -------------------------------------------------------------
 # 4. SAVE JSON FILES
 # -------------------------------------------------------------

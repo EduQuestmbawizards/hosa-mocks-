@@ -11,6 +11,7 @@ import {
   Check,
   CheckCircle2,
   Clock,
+  CloudOff,
   ExternalLink,
   Eye,
   FileText,
@@ -285,11 +286,6 @@ export default function ExamAttemptPage({
     setAnswers(newAnswers);
     persistDraft(newAnswers, essayText);
     questionStartTimeRef.current = Date.now();
-
-    // Auto-check in practice mode if toggle is on
-    if (isPracticeMode && autoCheckEnabled) {
-      handleCheckAnswer(activeQ.id, [optionIndex]);
-    }
   };
 
   // 5. Practice Mode: Check Answer for Single Question (§B)
@@ -364,7 +360,6 @@ export default function ExamAttemptPage({
   const handleClearChoice = () => {
     const activeQ = questions[currentIndex];
     if (!activeQ) return;
-    if (isPracticeMode && answers[activeQ.id]?.checked) return; // locked if checked
     const prev = answers[activeQ.id] || { selected: [], timeSpentSec: 0, flagged: false };
     const newAnswers = { ...answers, [activeQ.id]: { ...prev, selected: [] } };
     setAnswers(newAnswers);
@@ -513,70 +508,39 @@ export default function ExamAttemptPage({
           </div>
         </div>
 
-        {/* Center: Running Score (Practice) or Plain Countdown (Mock) */}
+        {/* Center: Countdown Clock */}
         <div className="flex items-center gap-3">
-          {isPracticeMode ? (
-            <div className="flex items-center gap-3">
-              {/* Running Score Pill */}
-              <div className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 flex items-center gap-2">
-                <span>Score:</span>
-                <span className="text-emerald-700 font-black">{correctCheckedCount}</span>
-                <span className="text-slate-400">/</span>
-                <span>{checkedAnswers.length}</span>
-                {checkedAnswers.length > 0 && (
-                  <span className="text-[11px] text-slate-500">
-                    ({Math.round((correctCheckedCount / checkedAnswers.length) * 100)}%)
-                  </span>
-                )}
-              </div>
-
-              {/* Optional Timer for Practice */}
-              {practiceTimerEnabled ? (
-                <div className="flex items-center gap-1.5 px-2.5 py-1 rounded bg-slate-50 border border-slate-200 text-xs font-mono font-bold text-slate-700">
-                  <Clock className="w-3.5 h-3.5 text-slate-400" />
-                  <span>{formatTimeLeft(timeLeft)}</span>
-                </div>
-              ) : (
-                <button
-                  onClick={() => setPracticeTimerEnabled(true)}
-                  className="hidden md:flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-slate-800"
-                  title="Enable suggested 48-min timer"
-                >
-                  <Timer className="w-3.5 h-3.5" /> Enable Timer
-                </button>
-              )}
-            </div>
-          ) : (
-            /* Plain countdown clock for real HOSA mock */
-            <div
-              className={`flex items-center gap-2 px-3 py-1.5 rounded-lg border font-mono font-bold text-sm tracking-wider ${
-                timeLeft < 300
-                  ? "bg-rose-50 border-rose-300 text-rose-700 animate-pulse"
-                  : timeLeft < 600
-                  ? "bg-amber-50 border-amber-300 text-amber-800"
-                  : "bg-slate-50 border-slate-200 text-slate-800"
-              }`}
-            >
-              <Clock className="w-4 h-4 text-slate-500" />
-              <span>{formatTimeLeft(timeLeft)}</span>
-            </div>
-          )}
+          <div
+            className={`flex items-center gap-2 px-3 py-1.5 rounded-lg border font-mono font-bold text-sm tracking-wider ${
+              timeLeft < 300
+                ? "bg-rose-50 border-rose-300 text-rose-700 animate-pulse"
+                : timeLeft < 600
+                ? "bg-amber-50 border-amber-300 text-amber-800"
+                : "bg-slate-50 border-slate-200 text-slate-800"
+            }`}
+          >
+            <Clock className="w-4 h-4 text-slate-500" />
+            <span>{formatTimeLeft(timeLeft)}</span>
+          </div>
         </div>
 
         {/* Right: Autosave Status, Mobile Bubble Sheet & Finish */}
         <div className="flex items-center gap-2 sm:gap-3">
-          {/* Practice Auto-check toggle */}
-          {isPracticeMode && (
-            <label className="hidden md:flex items-center gap-1.5 text-xs text-slate-600 font-medium cursor-pointer">
-              <input
-                type="checkbox"
-                checked={autoCheckEnabled}
-                onChange={(e) => setAutoCheckEnabled(e.target.checked)}
-                className="rounded text-sky-600 focus:ring-sky-500"
-              />
-              <span>Auto-Check</span>
-            </label>
-          )}
+          <div className="hidden sm:flex items-center gap-1.5 text-xs text-slate-500 font-medium">
+            {saveStatus === "saving" ? (
+              <span className="flex items-center gap-1 text-sky-600">
+                <Loader2 className="w-3.5 h-3.5 animate-spin" /> Saving...
+              </span>
+            ) : saveStatus === "offline" ? (
+              <span className="flex items-center gap-1 text-amber-600">
+                <CloudOff className="w-3.5 h-3.5" /> Saved locally
+              </span>
+            ) : (
+              <span className="flex items-center gap-1 text-emerald-600">
+                <Check className="w-3.5 h-3.5 text-emerald-600" /> Saved
+              </span>
+            )}
+          </div>
 
           <button
             onClick={() => setBubbleSheetOpen(true)}
@@ -592,7 +556,7 @@ export default function ExamAttemptPage({
             className="px-3.5 sm:px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center gap-1.5"
           >
             <Send className="w-3.5 h-3.5" />
-            <span>Finish</span>
+            <span>Finish & Submit</span>
           </button>
         </div>
       </header>
@@ -707,32 +671,20 @@ export default function ExamAttemptPage({
                     const letters = ["A", "B", "C", "D", "E", "F", "G", "H"];
                     const qState = answers[activeQuestion.id];
                     const isSelected = qState?.selected?.[0] === optIdx;
-                    const isChecked = qState?.checked;
-                    const isCorrect = qState?.correct?.[0] === optIdx;
 
-                    let cardStyle = "bg-white border-slate-200 hover:border-slate-300 hover:bg-slate-50/80";
-                    let bubbleStyle = "border-2 border-slate-300 text-slate-600";
-
-                    if (isChecked) {
-                      if (isCorrect) {
-                        cardStyle = "bg-emerald-50 border-emerald-500 ring-2 ring-emerald-400 font-semibold text-emerald-950";
-                        bubbleStyle = "bg-emerald-600 text-white";
-                      } else if (isSelected && !qState?.is_correct) {
-                        cardStyle = "bg-rose-50 border-rose-400 ring-2 ring-rose-400 font-semibold text-rose-950";
-                        bubbleStyle = "bg-rose-600 text-white";
-                      }
-                    } else if (isSelected) {
-                      cardStyle = "bg-sky-50 border-sky-500 ring-2 ring-sky-400 shadow-sm";
-                      bubbleStyle = "bg-sky-600 text-white shadow-sm";
-                    }
+                    const cardStyle = isSelected
+                      ? "bg-sky-50 border-sky-500 ring-2 ring-sky-400 shadow-sm"
+                      : "bg-white border-slate-200 hover:border-slate-300 hover:bg-slate-50/80";
+                    const bubbleStyle = isSelected
+                      ? "bg-sky-600 text-white shadow-sm"
+                      : "border-2 border-slate-300 text-slate-600";
 
                     return (
                       <button
                         key={optIdx}
                         type="button"
-                        disabled={isPracticeMode && isChecked}
                         onClick={() => handleSelectOption(optIdx)}
-                        className={`w-full p-4 rounded-xl border text-left transition flex items-start justify-between gap-3 ${cardStyle}`}
+                        className={`w-full p-4 rounded-xl border text-left transition flex items-start justify-between gap-3 cursor-pointer ${cardStyle}`}
                       >
                         <div className="flex items-start gap-3">
                           <div
@@ -740,91 +692,17 @@ export default function ExamAttemptPage({
                           >
                             {letters[optIdx]}
                           </div>
-                          <div className="text-sm pt-0.5 leading-snug">{optText}</div>
+                          <div className="text-sm pt-0.5 leading-snug text-slate-800">{optText}</div>
                         </div>
 
-                        {isChecked && (
-                          <div className="text-xs font-bold whitespace-nowrap pl-2">
-                            {isCorrect && (
-                              <span className="text-emerald-700 flex items-center gap-1">
-                                <Check className="w-4 h-4" /> Correct
-                              </span>
-                            )}
-                            {isSelected && !qState?.is_correct && (
-                              <span className="text-rose-700 flex items-center gap-1">
-                                <X className="w-4 h-4" /> Your Choice
-                              </span>
-                            )}
+                        {isSelected && (
+                          <div className="text-xs font-bold whitespace-nowrap pl-2 text-sky-700 flex items-center gap-1">
+                            <Check className="w-4 h-4 text-sky-600" /> Selected
                           </div>
                         )}
                       </button>
                     );
                   })}
-                </div>
-              )}
-
-              {/* Practice Mode: Check Answer Button & Instant Feedback Panel (§B) */}
-              {isPracticeMode && (
-                <div className="pt-2 border-t border-slate-100 space-y-4">
-                  {!answers[activeQuestion?.id]?.checked ? (
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs text-slate-500">
-                        Select an option and click Check to see immediate rationales.
-                      </span>
-                      <button
-                        onClick={() => handleCheckAnswer(activeQuestion.id)}
-                        disabled={
-                          checkingAnswer ||
-                          !answers[activeQuestion?.id]?.selected ||
-                          answers[activeQuestion?.id]?.selected.length === 0
-                        }
-                        className="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs shadow-sm transition disabled:opacity-40 flex items-center gap-1.5"
-                      >
-                        {checkingAnswer ? (
-                          <>
-                            <Loader2 className="w-3.5 h-3.5 animate-spin" /> Checking...
-                          </>
-                        ) : (
-                          <>
-                            <CheckCircle2 className="w-4 h-4" /> Check Answer
-                          </>
-                        )}
-                      </button>
-                    </div>
-                  ) : (
-                    /* Instant Feedback Revealed After Check */
-                    <div
-                      className={`p-4 rounded-xl border space-y-2 text-xs ${
-                        answers[activeQuestion?.id]?.is_correct
-                          ? "bg-emerald-50 border-emerald-300 text-emerald-950"
-                          : "bg-rose-50 border-rose-300 text-rose-950"
-                      }`}
-                    >
-                      <div className="flex items-center gap-2 font-bold text-sm">
-                        {answers[activeQuestion?.id]?.is_correct ? (
-                          <>
-                            <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                            <span>Correct! Excellent recall.</span>
-                          </>
-                        ) : (
-                          <>
-                            <XCircle className="w-4 h-4 text-rose-600" />
-                            <span>Incorrect. Review the official rationale below:</span>
-                          </>
-                        )}
-                      </div>
-
-                      <p className="leading-relaxed text-slate-800">
-                        {answers[activeQuestion?.id]?.explanation || "Official rationale recorded."}
-                      </p>
-
-                      {answers[activeQuestion?.id]?.source_ref && (
-                        <div className="text-[11px] font-semibold text-slate-600 pt-1 border-t border-slate-200/60">
-                          Reference: {answers[activeQuestion?.id]?.source_ref}
-                        </div>
-                      )}
-                    </div>
-                  )}
                 </div>
               )}
 
@@ -919,16 +797,9 @@ export default function ExamAttemptPage({
               <span className="flex items-center gap-1">
                 <span className="w-2.5 h-2.5 rounded-full border border-slate-300 inline-block" /> Empty
               </span>
-              {isPracticeMode && (
-                <>
-                  <span className="flex items-center gap-1">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" /> Correct
-                  </span>
-                  <span className="flex items-center gap-1">
-                    <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" /> Wrong
-                  </span>
-                </>
-              )}
+              <span className="flex items-center gap-1">
+                <Bookmark className="w-3 h-3 fill-amber-500 text-amber-500 inline-block" /> Flagged
+              </span>
             </div>
           </div>
 
@@ -936,8 +807,7 @@ export default function ExamAttemptPage({
             {questions.map((q, idx) => {
               const qState = answers[q.id];
               const isCurrent = idx === currentIndex;
-              const isChecked = qState?.checked;
-              const isCorrect = qState?.is_correct;
+              const isAnswered = qState?.selected && qState.selected.length > 0;
               const isFlagged = qState?.flagged;
 
               return (
@@ -947,10 +817,8 @@ export default function ExamAttemptPage({
                   className={`p-2 rounded-lg border cursor-pointer transition flex items-center justify-between text-xs ${
                     isCurrent
                       ? "border-sky-500 bg-sky-50 ring-1 ring-sky-400"
-                      : isChecked && isCorrect
-                      ? "border-emerald-200 bg-emerald-50/40"
-                      : isChecked && !isCorrect
-                      ? "border-rose-200 bg-rose-50/40"
+                      : isAnswered
+                      ? "border-sky-200 bg-sky-50/40"
                       : "border-slate-100 hover:bg-slate-50"
                   }`}
                 >
@@ -964,17 +832,13 @@ export default function ExamAttemptPage({
                     </span>
 
                     <div className="flex items-center gap-1.5">
-                      {["A", "B", "C", "D"].map((letter, optIdx) => {
+                      {["A", "B", "C", "D"].slice(0, q.options?.length || 4).map((letter, optIdx) => {
                         const filled = qState?.selected?.[0] === optIdx;
                         return (
                           <div
                             key={letter}
                             className={`w-5 h-5 rounded-full text-[10px] font-bold flex items-center justify-center transition ${
-                              isChecked && isCorrect && filled
-                                ? "bg-emerald-600 text-white"
-                                : isChecked && !isCorrect && filled
-                                ? "bg-rose-600 text-white"
-                                : filled
+                              filled
                                 ? "bg-sky-600 text-white"
                                 : "border border-slate-300 text-slate-400"
                             }`}
@@ -1014,38 +878,38 @@ export default function ExamAttemptPage({
 
             <div className="p-3 text-xs bg-sky-50 border-b border-sky-100 text-sky-900 font-semibold flex justify-between">
               <span>{answeredCount} of {totalQuestions} Answered</span>
-              {isPracticeMode && <span>{correctCheckedCount} Correct</span>}
+              <span>{unansweredCount} Remaining</span>
             </div>
 
             <div className="flex-1 overflow-y-auto p-4 space-y-2">
               {questions.map((q, idx) => {
                 const qState = answers[q.id];
                 const isCurrent = idx === currentIndex;
-                const isChecked = qState?.checked;
-                const isCorrect = qState?.is_correct;
+                const isAnswered = qState?.selected && qState.selected.length > 0;
+                const isFlagged = qState?.flagged;
 
                 return (
                   <div
                     key={q.id}
                     onClick={() => jumpToQuestion(idx)}
                     className={`p-2.5 rounded-lg border cursor-pointer flex items-center justify-between text-xs ${
-                      isCurrent ? "border-sky-500 bg-sky-50 ring-1 ring-sky-400" : "border-slate-100"
+                      isCurrent
+                        ? "border-sky-500 bg-sky-50 ring-1 ring-sky-400"
+                        : isAnswered
+                        ? "border-sky-200 bg-sky-50/40"
+                        : "border-slate-100"
                     }`}
                   >
                     <div className="flex items-center gap-2">
                       <span className="w-6 font-bold text-slate-500">{idx + 1}.</span>
                       <div className="flex items-center gap-1.5">
-                        {["A", "B", "C", "D"].map((letter, optIdx) => {
+                        {["A", "B", "C", "D"].slice(0, q.options?.length || 4).map((letter, optIdx) => {
                           const filled = qState?.selected?.[0] === optIdx;
                           return (
                             <div
                               key={letter}
                               className={`w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center ${
-                                isChecked && isCorrect && filled
-                                  ? "bg-emerald-600 text-white"
-                                  : isChecked && !isCorrect && filled
-                                  ? "bg-rose-600 text-white"
-                                  : filled
+                                filled
                                   ? "bg-sky-600 text-white"
                                   : "border border-slate-300 text-slate-400"
                               }`}
@@ -1056,6 +920,8 @@ export default function ExamAttemptPage({
                         })}
                       </div>
                     </div>
+
+                    {isFlagged && <Bookmark className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />}
                   </div>
                 );
               })}

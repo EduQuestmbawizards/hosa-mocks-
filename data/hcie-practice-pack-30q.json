@@ -402,9 +402,7 @@
         "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
         "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
         "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
-        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
-        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
-        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)"
       ],
       "correct": [
         3
@@ -423,9 +421,7 @@
         "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
         "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
         "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
-        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
-        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
-        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)"
       ],
       "correct": [
         0
@@ -444,9 +440,7 @@
         "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
         "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
         "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
-        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
-        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
-        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)"
       ],
       "correct": [
         1
@@ -465,12 +459,10 @@
         "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
         "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
         "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
-        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
-        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
         "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
       ],
       "correct": [
-        5
+        3
       ],
       "explanation": "Left/right cardiac nerve remodeling — SD",
       "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
@@ -486,12 +478,10 @@
         "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
         "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
         "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
-        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
-        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
-        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)"
       ],
       "correct": [
-        4
+        3
       ],
       "explanation": "GLP-1 label update for NAION — HL",
       "source_ref": "Healthline, Medical News Today, Johns Hopkins & ScienceDaily (July–Nov 2026)",
@@ -507,9 +497,7 @@
         "ScienceDaily (Aug 2026) — Methionine, isoleucine, and valine",
         "Medical News Today (Jul–Sep 2026) — Cyclospora intestinal infection",
         "Healthline (Nov 2026) — Measles resurgence (96% unvaccinated/unknown status)",
-        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)",
-        "Healthline (Nov 2026) — Non-arteritic anterior ischemic optic neuropathy (NAION)",
-        "ScienceDaily / Univ. of Bristol (Oct 2026) — Distinct left vs. right cardiac nerve remodeling"
+        "Medical News Today (Jul–Nov 2026) — Abnormal hemoglobin (low: +16% risk; high: +7% risk)"
       ],
       "correct": [
         2
