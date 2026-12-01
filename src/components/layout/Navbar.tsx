@@ -113,7 +113,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <nav className="hidden md:flex items-center gap-4 lg:gap-6 text-sm font-medium text-slate-600">
             <Link
               href="/"
               className={`transition hover:text-sky-600 ${
@@ -143,6 +143,14 @@ export default function Navbar() {
               <Award className="w-4 h-4 text-emerald-600" />
               ST Skills
             </Link>
+            <a
+              href="https://ai-planner.eduquest.org.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200 hover:bg-sky-100 transition whitespace-nowrap"
+            >
+              🗓️ Session Planner
+            </a>
 
             {user && (
               <Link
@@ -312,6 +320,15 @@ export default function Navbar() {
                 70% Mastery
               </span>
             </Link>
+            <a
+              href="https://ai-planner.eduquest.org.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileMenuOpen(false)}
+              className="px-3 py-2 text-sm font-semibold text-sky-700 bg-sky-50 border border-sky-200 hover:bg-sky-100 rounded-md flex items-center gap-2 transition"
+            >
+              🗓️ Session Planner
+            </a>
 
             {user && (
               <Link
